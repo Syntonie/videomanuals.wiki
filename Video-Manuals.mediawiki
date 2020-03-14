@@ -4,7 +4,7 @@ It is still a work in progress so if you find some documentation that is not lis
 
 == Digital Video Mixers ==
 {|
-| valign="top" |
+| valign="top" | 
 {| class="wikitable" style="margin-left: auto; margin-right: 0px;"
 |-
 ! Panasonic
@@ -40,7 +40,7 @@ It is still a work in progress so if you find some documentation that is not lis
 |-
 | SFX-11
 |}
-| valign="top" |
+| valign="top"  style="text-align: center;" | 
 {| class="wikitable" 
 |-
 ! Roland/Edirol
@@ -48,7 +48,6 @@ It is still a work in progress so if you find some documentation that is not lis
 | V4
 |-
 | V8
-|}
 |}
 | valign="top" |
 {| class="wikitable" 
@@ -67,6 +66,7 @@ It is still a work in progress so if you find some documentation that is not lis
 == Time Base Correctors ==
 
 == Video Synthesizers ==
+== Titlers ==
 
 == Cameras ==
 
